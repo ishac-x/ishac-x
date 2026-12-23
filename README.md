@@ -82,7 +82,7 @@ me = {
 ## 🧰 stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,postgres,docker,git,github,vscode,figma,notion&perline=14&theme=light" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,css,html,idea,java,js,react,nodejs,vscode,notion&perline=14&theme=light" alt="Tech stack" />
 </p>
 
 <p align="center">
