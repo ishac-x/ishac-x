@@ -34,7 +34,7 @@ me = {
 }
 ```
 
-## 🚀 projects
+<!-- ## 🚀 projects
 
 <table>
   <tr>
@@ -77,7 +77,7 @@ me = {
       <p>Explore my other projects and repositories.</p>
     </td>
   </tr>
-</table>
+</table> -->
 
 ## 🧰 stack
 
